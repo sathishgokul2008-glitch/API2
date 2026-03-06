@@ -1,0 +1,100 @@
+body{
+font-family: Arial, Helvetica, sans-serif;
+background: linear-gradient(135deg,#667eea,#764ba2);
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.container{
+background:white;
+padding:30px;
+border-radius:15px;
+width:400px;
+text-align:center;
+}
+
+h1{
+margin-bottom:20px;
+}
+
+.search-section{
+display:flex;
+gap:10px;
+margin-bottom:30px;
+}
+
+#city-input{
+flex:1;
+padding:12px;
+border-radius:25px;
+border:2px solid #ddd;
+font-size:16px;
+outline:none;
+}
+
+#city-input:focus{
+border-color:#667eea;
+}
+
+#search-btn{
+padding:12px 20px;
+border:none;
+border-radius:25px;
+background:#667eea;
+color:white;
+cursor:pointer;
+transition:0.3s;
+}
+
+#search-btn:hover{
+opacity:0.9;
+transform:scale(1.05);
+}
+
+/* Weather Card */
+
+.weather-card{
+background:#f5f7ff;
+padding:20px;
+border-radius:10px;
+}
+
+.temp{
+font-size:32px;
+font-weight:bold;
+}
+
+/* Error Message */
+
+.error-message{
+background:#ffe6e6;
+color:#c0392b;
+padding:15px;
+border-radius:10px;
+border-left:5px solid red;
+}
+
+/* Loading */
+
+.loading-container{
+display:flex;
+flex-direction:column;
+align-items:center;
+gap:10px;
+}
+
+.spinner{
+width:40px;
+height:40px;
+border:5px solid #eee;
+border-top:5px solid #667eea;
+border-radius:50%;
+animation:spin 1s linear infinite;
+}
+
+@keyframes spin{
+0%{transform:rotate(0deg);}
+100%{transform:rotate(360deg);}
+}
